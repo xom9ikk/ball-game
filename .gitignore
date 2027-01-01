@@ -25,3 +25,4 @@ yarn-error.log*
 .idea
 
 /generator/node_modules
+.wrangler
