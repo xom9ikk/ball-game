@@ -42,7 +42,7 @@ export const Main: FC = () => {
   const [x, _setX] = useState(0);
   const [y, _setY] = useState(0);
   const [isMoved, _setIsMoved] = useState(false);
-  const [grid, _setGrid] = useState();
+  const [grid, _setGrid] = useState<any>();
 
   const xRef = React.useRef(x);
   const yRef = React.useRef(y);
